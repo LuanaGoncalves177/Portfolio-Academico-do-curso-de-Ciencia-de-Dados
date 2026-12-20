@@ -1,0 +1,17 @@
+﻿Termo,Definição
+Classificação,Prever categoria/classe (valor discreto)
+Regressão,Prever valor numérico contínuo
+Overfitting,"Modelo muito complexo, decora treino mas não generaliza"
+Underfitting,"Modelo muito simples, não captura padrões"
+Acurácia,Percentual de previsões corretas
+Precision,"Das previsões positivas, quantas estavam corretas"
+Recall,"Dos casos positivos reais, quantos o modelo encontrou"
+F1-Score,Média harmônica entre precision e recall
+MSE,Mean Squared Error - média dos erros ao quadrado
+RMSE,Root MSE - raiz quadrada do MSE
+MAE,Mean Absolute Error - média dos erros absolutos
+R²,R-squared - proporção da variância explicada
+Matriz de Confusão,"Tabela mostrando VP, FP, FN, VN"
+Cross-Validation,Validação cruzada - testar em múltiplas divisões
+Grid Search,Busca exaustiva de melhores hiperparâmetros
+Feature Importance,Importância de cada variável no modelo

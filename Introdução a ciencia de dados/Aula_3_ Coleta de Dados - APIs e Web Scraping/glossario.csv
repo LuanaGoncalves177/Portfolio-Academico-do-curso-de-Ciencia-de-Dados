@@ -1,0 +1,11 @@
+﻿Termo,Definição
+API,Interface que permite comunicação entre softwares
+Endpoint,URL específica de uma API que retorna um recurso
+HTTP,Protocolo de comunicação da web
+JSON,Formato leve de troca de dados (chave-valor)
+Web Scraping,Extração automatizada de dados de sites
+BeautifulSoup,Biblioteca Python para parsear HTML
+Parser,Programa que analisa e estrutura dados brutos
+User-Agent,Identificador do navegador/cliente na requisição
+robots.txt,Arquivo que diz aos bots o que podem acessar
+Rate Limiting,Limite de requisições por tempo imposto pela API

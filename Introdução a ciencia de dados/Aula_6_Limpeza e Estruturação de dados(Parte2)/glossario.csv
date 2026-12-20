@@ -1,0 +1,13 @@
+﻿Termo,Definição
+Outlier,Valor extremo que se desvia significativamente da maioria dos dados.
+IQR,Intervalo Interquartil (Q3 - Q1). Usado para detectar outliers.
+Capping/Winsorizing,Técnica de limitar valores extremos a um máximo/mínimo definido.
+Scaling,Processo de colocar variáveis numéricas na mesma escala.
+MinMax Scaling,Normalização que comprime dados entre 0 e 1.
+Standardization,Padronização que centraliza dados em média 0 e desvio 1.
+Label Encoding,Codificação que atribui um número inteiro único para cada categoria.
+One-Hot Encoding,Codificação que cria colunas binárias (0/1) para cada categoria.
+Dummy Variable Trap,Problema de multicolinearidade ao manter todas as colunas dummy.
+Data Leakage,Vazamento de informação do conjunto de teste para o treino.
+Ordinal,"Variável categórica que possui uma ordem natural (ex: Baixo, Médio, Alto)."
+Nominal,"Variável categórica sem ordem natural (ex: Cores, Cidades)."

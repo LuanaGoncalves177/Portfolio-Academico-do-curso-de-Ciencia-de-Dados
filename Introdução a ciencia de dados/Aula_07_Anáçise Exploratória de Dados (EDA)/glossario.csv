@@ -1,0 +1,13 @@
+﻿Termo,Definição
+EDA,Exploratory Data Analysis - Análise Exploratória de Dados
+Histograma,Gráfico que mostra distribuição de frequência de variável numérica
+Boxplot,"Gráfico que mostra mediana, quartis e outliers"
+Scatter Plot,Gráfico de dispersão mostrando relação entre duas variáveis
+Heatmap,Mapa de calor que usa cores para representar valores (ex: correlação)
+KDE,Kernel Density Estimation - estimativa suavizada de distribuição
+Correlação de Pearson,Mede relação linear entre duas variáveis (-1 a +1)
+Pairplot,Grid de scatter plots mostrando todas as combinações de variáveis
+FacetGrid,Múltiplos gráficos lado a lado divididos por categoria
+Overplotting,Problema quando muitos pontos se sobrepõem no scatter plot
+Multicolinearidade,Quando variáveis preditoras têm alta correlação entre si
+Anscombe's Quartet,4 datasets com estatísticas idênticas mas visualizações diferentes

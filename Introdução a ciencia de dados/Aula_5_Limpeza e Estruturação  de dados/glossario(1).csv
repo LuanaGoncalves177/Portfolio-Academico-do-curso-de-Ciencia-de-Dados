@@ -1,0 +1,11 @@
+﻿Termo,Definição
+NaN,Not a Number. Representa valor ausente ou missing no Pandas/NumPy.
+Dropna,Método para remover linhas ou colunas que contenham valores ausentes.
+Fillna,Método para preencher valores ausentes com um valor específico ou estatística.
+Duplicata,"Linha ou registro que se repete no dataset, podendo enviesar análises."
+String,"Tipo de dado textual. No Pandas, acessado via ".str.
+To_numeric,Função do Pandas para converter colunas para tipo numérico.
+To_datetime,Função do Pandas para converter colunas para tipo data/hora.
+Outlier,Valor extremo que foge do padrão (será visto na Aula 6).
+Normalização,Escalonamento de dados para uma faixa específica (ex: 0 a 1) (Aula 6).
+One-Hot Encoding,Técnica para transformar variáveis categóricas em colunas binárias (Aula 6).
