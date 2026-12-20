@@ -1,52 +1,54 @@
-# Portfólio Acadêmico — Ciência de Dados
+# Portfólio Acadêmico — Ciência de Dados / Academic Portfolio — Data Science
 
-Repositório dos trabalhos e projetos do curso de pós-graduação em Ciência de Dados.
+Repositório dos trabalhos, exercícios, notebooks e projetos desenvolvidos ao longo do curso de Especialização em Ciência de Dados (IFSP).
 
-## Conteúdo (updates)
-
-1. **Exercício 01:** Cálculo de consumo médio de combustível. - 09/08/2026
-2. **Exercício 02:** Função para calcular o valor de uma compra. - 09/08/2026
-3. 1ª Lista de exercícios de Python. - 14/08/26.
-4. 2ª Lista de ecercícios de Python. - 16/08/2026
-5. 1ª Lista de Desafios próprios - Combinações Simples e compostas e Permutação. - 20/08/2026
-6. 3ª Lista de exercícios de Python - 23/08/26
-
-## Notebooks de Sala de Aulas
-1. 01_variaveis_e_tipos 03/09/26
-2. 02_funcoes 03/09/26
-3. condicionais 03/09/26
-4. bibliotecas_externas (Nunpy e virtualenv) 03/09/26
-5. dicionarios 03/09/26
-6. lists 03/09/26
-7. strings 03/09/26
-8. tuplas 03/09/26
-
-
-# Academic Portfolio — Data Science
-
-Repository for assignments, exercises, and projects developed during the Postgraduate Program in Data Science (IFSP).
+*Repository for assignments, exercises, notebooks, and projects developed during the Postgraduate Program in Data Science (IFSP).*
 
 ---
 
-## English Version
+## 📁 Estrutura do Repositório / Repository Structure
 
-### Contents & Updates
+### 1. Introdução à Programação Python (`Introdocao_a_programacao_Python`)
+Notebooks de sala de aula cobrindo fundamentos, estruturas de dados e bibliotecas essenciais:
+- Variáveis, tipos primitivos, funções, condicionais (*conditionals*), strings, listas, tuplas e dicionários.
+- Bibliotecas externas e análise/visualização de dados com **Pandas**, **NumPy** e **Matplotlib**.
 
-1. **Exercise 01:** Average fuel consumption calculator. — *09/08/2026*
-2. **Exercise 02:** Function to calculate total purchase value. — *09/08/2026*
-3. **1st Python Exercise List:** Fundamentals and initial practice. — *14/08/2026*
-4. **2nd Python Exercise List:** Intermediate logic and data structures. — *16/08/2026*
-5. **1st Original Challenge List:** Simple & compound combinations and permutations. — *20/08/2026*
-6. **3rd Python Exercise List:** Business rules, list comprehensions, modularization, and dynamic dictionary CRUD. — *23/08/2026*
+### 2. Desafios e Exercícios (`Desafios_Exercícios`)
+- `Exercício1.ipynb` — Cálculo de consumo médio de combustível (09/08/2026)
+- `Exercício2.ipynb` — Função para calcular o valor de uma compra (09/08/2026)
+- `Lista_de_Exercícios_1 (1).ipynb` — 1ª Lista de exercícios de Python (14/08/2026)
+- `Lista_de_Exercícios2 (1).ipynb` — 2ª Lista de exercícios de Python (16/08/2026)
+- `Python_Desafios1 (1).ipynb` — Desafios próprios: combinações simples/compostas e permutação (20/08/2026)
+- `Lista_de_exercícios3 (1).ipynb` — 3ª Lista de exercícios de Python (23/08/2026)
+- `Nunpy_Basico_Exercícios.ipynb`, `exercicios_numpy.ipynb`, `Desafios_Nunpy_Continuacao.ipynb` e `Numpy_final.ipynb` — Exercícios e desafios com **NumPy**
 
-## Classroom's notebooks
-1. 01_variables_and_types 09/03/2026
-2. 02_functions 09/03/2026
-3. condicionals 09/03/2026
-4. libraries (Nunpy e virtualenv) 09/03/2026
-5. dictionaries 09/03/2026
-6. lists 09/03/2026
-7. strings 09/03/2026
-8. tuples 09/03/2026
+### 3. Introdução à Ciência de Dados (`Introdução a ciencia de dados`)
+Aulas e projetos práticos cobrindo o ciclo completo de Ciência de Dados:
+- `Aula_1_Conceitos Fundamentais` — Conceitos fundamentais
+- `Aula_2_IA_&_ML` — Inteligência Artificial e Machine Learning
+- `Aula_3_ Coleta de Dados - APIs e Web Scraping` — Coleta de dados (APIs e Web Scraping)
+- `Aula_4_Projeto de coleta de dados` — Projeto de coleta de dados
+- `Aula_5_Limpeza e Estruturação  de dados` — Limpeza e estruturação de dados (Parte 1)
+- `Aula_6_Limpeza e Estruturação de dados(Parte2)` — Limpeza e estruturação de dados (Parte 2)
+- `Aula_07_Análise Exploratória de Dados (EDA)` — Análise Exploratória de Dados (EDA)
+- `Aula_08_Apresentação de Modelagem de Machine Learning` — Modelagem de Machine Learning
+- `Aula_09_Avaliação Avançada e Ajuste de Modelos` — Avaliação avançada e ajuste de modelos
+- `Aula_10_Implementação de modelos` — Implementação de modelos
 
+### 4. Estatística para Ciência de Dados (`Estatística para ciência de dados`)
+Materiais, aulas e atividades práticas:
+- `Atividades` — Exercícios e atividades práticas
+- `Aula1_Estatística_Descritiva&Discreta` — Estatística descritiva e distribuições discretas
+- `Aula2_Probabilidade` — Fundamentos de probabilidade
+- `Aula3_Amostragem` — Materiais de apoio sobre amostragem
+- `Aula4_Amostragem` — Técnicas e aplicações de amostragem
+
+---
+
+## 🛠️ Tecnologias Utilizadas / Tech Stack
+- **Python** (`Pandas`, `NumPy`, `Matplotlib`)
+- **Jupyter Notebook / Google Colab**
+- **APIs & Web Scraping**
+- **Estatística, EDA & Machine Learning**
+  
 --
